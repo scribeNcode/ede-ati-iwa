@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call Confirmed | Èdè àti Ìwà</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Meta Pixel + Schedule Conversion Event -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'YOUR_META_PIXEL_ID');
+    fbq('track', 'PageView');
+    fbq('track', 'Schedule');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=YOUR_META_PIXEL_ID&ev=Schedule&noscript=1"
+  /></noscript>
+
+  <!-- TikTok Pixel + Schedule Conversion Event -->
+  <script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+      var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+      ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+      ttq.load('YOUR_TIKTOK_PIXEL_ID');
+      ttq.page();
+      ttq.track('Schedule');
+    }(window, document, 'ttq');
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">ÈÌ</span>
+        <div class="brand-text">
+          <span class="brand-name">Èdè àti Ìwà</span>
+          <span class="brand-tagline">Language &amp; Character</span>
+        </div>
+      </a>
+    </div>
+  </header>
+
+  <main class="thankyou-main">
+    <div class="container">
+      <div class="thankyou-card">
+        <div class="check-badge">✓</div>
+        <span class="pill-badge">Booking Confirmed</span>
+        <h1>Ẹ ṣé! Your 15-Minute Yoruba Assessment Call is Booked</h1>
+        <p class="lead">
+          We’ve sent your calendar invitation and video meeting link to your email. We look forward to meeting you and your child!
+        </p>
+
+        <div class="prep-box">
+          <h2>3 Quick Things Before Our Call:</h2>
+          <ol>
+            <li><strong>Check your inbox (and spam folder):</strong> Accept the calendar invite so it locks into your UK/local schedule.</li>
+            <li><strong>Have your child nearby:</strong> Even 3–5 minutes together helps us gauge their comfort and keep it fun.</li>
+            <li><strong>Confirm on WhatsApp:</strong> Tap below to send a quick hello so we can send you a friendly reminder before the call.</li>
+          </ol>
+        </div>
+
+        <div class="thankyou-actions">
+          <a href="https://wa.me/2348000000000?text=Hello%20%C3%88d%C3%A8%20%C3%A0ti%20%C3%8Cw%C3%A0%2C%20I%20just%20booked%20our%20free%2015-minute%20Yoruba%20assessment%20call!"
+             target="_blank"
+             rel="noopener"
+             class="btn btn-primary btn-lg">
+            Confirm via WhatsApp
+          </a>
+          <a href="index.html" class="btn btn-outline">Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Èdè àti Ìwà. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
